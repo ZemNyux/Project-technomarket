@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адмінка - TechnoMarket</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/admin.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TechnoMarket</a>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="index.html">Каталог</a>
+      <a href="cart.html">Кошик</a>
+    </nav>
+  </header>
+
+  <main class="admin-layout">
+    <section>
+      <p class="eyebrow">Модератор</p>
+      <h1>Панель керування</h1>
+      <div id="adminMessage" class="status"></div>
+    </section>
+
+    <section class="admin-grid">
+      <form id="userForm" class="admin-card" novalidate>
+        <h2>Реєстрація модератора</h2>
+        <label>Ім'я <input name="name" required></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Пароль <input name="password" type="password" minlength="6" required></label>
+        <button class="primary-button" type="submit">Зареєструвати</button>
+      </form>
+
+      <form id="categoryForm" class="admin-card" novalidate>
+        <h2>Нова категорія</h2>
+        <label>ID категорії <input name="id" placeholder="gaming" required></label>
+        <label>Назва <input name="name" placeholder="Ігрові товари" required></label>
+        <button class="primary-button" type="submit">Додати категорію</button>
+      </form>
+
+      <form id="productForm" class="admin-card wide-card" novalidate>
+        <h2>Новий товар</h2>
+        <div class="form-grid">
+          <label>Назва <input name="name" required></label>
+          <label>Категорія <select name="categoryId" id="categorySelect"></select></label>
+          <label>Тип
+            <select name="type">
+              <option value="electronics">Електроніка</option>
+              <option value="accessory">Аксесуар</option>
+              <option value="clothing">Гаджет/одяг</option>
+            </select>
+          </label>
+          <label>Ціна <input name="price" type="number" min="1" required></label>
+          <label>Стара ціна <input name="oldPrice" type="number" min="1"></label>
+          <label>Рейтинг <input name="rating" type="number" min="1" max="5" step="0.1" value="4.5"></label>
+          <label>Популярність <input name="popularity" type="number" min="1" max="100" value="70"></label>
+          <label>Кількість <input name="stock" type="number" min="1" value="10"></label>
+          <label class="full-row">URL зображення <input name="image" required value="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"></label>
+          <label class="full-row">Опис <textarea name="description" required></textarea></label>
+          <label class="full-row">Характеристики <textarea name="characteristics" placeholder="Екран: 15 дюймів&#10;Пам'ять: 16 ГБ&#10;Гарантія: 12 місяців" required></textarea></label>
+        </div>
+        <button class="primary-button" type="submit">Додати товар</button>
+      </form>
+    </section>
+
+    <section class="admin-grid">
+      <div class="admin-card">
+        <h2>Користувачі</h2>
+        <div id="usersList" class="compact-list"></div>
+      </div>
+      <div class="admin-card">
+        <h2>Замовлення</h2>
+        <div id="ordersList" class="compact-list"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

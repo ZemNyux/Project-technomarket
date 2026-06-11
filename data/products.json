@@ -1,0 +1,136 @@
+{
+  "categories": [
+    { "id": "all", "name": "Всі товари", "icon": "grid" },
+    { "id": "electronics", "name": "Електроніка", "icon": "monitor" },
+    { "id": "accessories", "name": "Аксесуари", "icon": "headphones" },
+    { "id": "wearables", "name": "Одяг та гаджети", "icon": "watch" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": "electronics",
+      "type": "electronics",
+      "name": "Ноутбук ProBook Air 14",
+      "price": 32999,
+      "oldPrice": 36999,
+      "rating": 4.8,
+      "popularity": 98,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80",
+      "description": "Легкий ноутбук для навчання, роботи з документами та програмування.",
+      "characteristics": {
+        "Екран": "14 IPS Full HD",
+        "Процесор": "Intel Core i5",
+        "Пам'ять": "16 ГБ RAM",
+        "Накопичувач": "512 ГБ SSD",
+        "Автономність": "до 11 годин",
+        "Гарантія": "24 місяці"
+      }
+    },
+    {
+      "id": 2,
+      "categoryId": "electronics",
+      "type": "electronics",
+      "name": "Смартфон PixelWave X",
+      "price": 24999,
+      "oldPrice": 27999,
+      "rating": 4.7,
+      "popularity": 95,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80",
+      "description": "Смартфон з якісною камерою, швидкою зарядкою та яскравим OLED-дисплеєм.",
+      "characteristics": {
+        "Екран": "6.4 OLED",
+        "Камера": "50 Мп",
+        "Пам'ять": "256 ГБ",
+        "Батарея": "5000 мАг",
+        "Захист": "IP68",
+        "Гарантія": "12 місяців"
+      }
+    },
+    {
+      "id": 3,
+      "categoryId": "accessories",
+      "type": "accessory",
+      "name": "Навушники SoundCore Max",
+      "price": 4999,
+      "oldPrice": 6299,
+      "rating": 4.6,
+      "popularity": 89,
+      "stock": 24,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "description": "Бездротові навушники з активним шумозаглушенням і насиченим звуком.",
+      "characteristics": {
+        "Тип": "Bluetooth 5.3",
+        "Автономність": "до 35 годин",
+        "Шумозаглушення": "ANC",
+        "Мікрофон": "подвійний",
+        "Вага": "260 г",
+        "Гарантія": "12 місяців"
+      }
+    },
+    {
+      "id": 4,
+      "categoryId": "accessories",
+      "type": "accessory",
+      "name": "Механічна клавіатура KeyLab TKL",
+      "price": 3699,
+      "oldPrice": 4299,
+      "rating": 4.5,
+      "popularity": 84,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80",
+      "description": "Компактна клавіатура з RGB-підсвіткою для навчання, роботи та ігор.",
+      "characteristics": {
+        "Формат": "TKL",
+        "Перемикачі": "Brown",
+        "Підключення": "USB-C",
+        "Підсвітка": "RGB",
+        "Матеріал": "алюміній",
+        "Гарантія": "18 місяців"
+      }
+    },
+    {
+      "id": 5,
+      "categoryId": "wearables",
+      "type": "clothing",
+      "name": "Смарт-годинник FitTrack 2",
+      "price": 6999,
+      "oldPrice": 7999,
+      "rating": 4.4,
+      "popularity": 86,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "description": "Годинник для спорту, сповіщень, контролю сну та активності.",
+      "characteristics": {
+        "Екран": "AMOLED",
+        "Датчики": "пульс, SpO2",
+        "Захист": "5 ATM",
+        "Автономність": "до 9 днів",
+        "Розмір": "універсальний",
+        "Гарантія": "12 місяців"
+      }
+    },
+    {
+      "id": 6,
+      "categoryId": "wearables",
+      "type": "clothing",
+      "name": "Рюкзак TechPack Urban",
+      "price": 2199,
+      "oldPrice": 2699,
+      "rating": 4.3,
+      "popularity": 78,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "description": "Міський рюкзак із відділенням для ноутбука та захистом від дощу.",
+      "characteristics": {
+        "Об'єм": "22 л",
+        "Ноутбук": "до 15.6 дюйма",
+        "Матеріал": "водостійкий поліестер",
+        "Кишені": "8 відділень",
+        "Колір": "графіт",
+        "Гарантія": "6 місяців"
+      }
+    }
+  ]
+}

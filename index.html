@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechnoMarket - інтернет-магазин</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TechnoMarket</a>
+    <label class="search">
+      <span>Пошук</span>
+      <input id="searchInput" type="search" placeholder="Ноутбук, навушники, рюкзак">
+    </label>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="cart.html">Кошик <span id="cartCount" class="counter">0</span></a>
+      <a href="admin.html">Адмінка</a>
+    </nav>
+  </header>
+
+  <main class="shop-layout">
+    <aside class="sidebar">
+      <h2>Категорії</h2>
+      <div id="categoryMenu" class="category-menu"></div>
+    </aside>
+
+    <section class="catalog">
+      <div class="catalog-toolbar">
+        <div>
+          <p class="eyebrow">Каталог</p>
+          <h1>Товари для роботи, навчання і щоденного життя</h1>
+        </div>
+        <div class="filters">
+          <label>
+            Ціна до
+            <input id="priceFilter" type="number" min="0" step="100" placeholder="будь-яка">
+          </label>
+          <label>
+            Сортування
+            <select id="sortSelect">
+              <option value="popular">За популярністю</option>
+              <option value="price-asc">Спочатку дешевші</option>
+              <option value="price-desc">Спочатку дорожчі</option>
+              <option value="rating">За рейтингом</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="statusMessage" class="status"></div>
+      <div id="productsGrid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="productDialog" class="product-dialog">
+    <button class="icon-button close-dialog" type="button" aria-label="Закрити">×</button>
+    <div id="productDetails"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>TechnoMarket © 2026. Навчальний фінальний проєкт JavaScript.</p>
+  </footer>
+</body>
+</html>

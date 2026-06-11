@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кошик - TechnoMarket</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/cart.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">TechnoMarket</a>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="index.html">Каталог</a>
+      <a href="admin.html">Адмінка</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section>
+      <p class="eyebrow">Ваше замовлення</p>
+      <h1>Кошик покупок</h1>
+      <div id="cartMessage" class="status"></div>
+      <div id="cartItems" class="cart-list"></div>
+      <div class="cart-summary">
+        <strong>Разом: <span id="cartTotal">0 грн</span></strong>
+        <button id="clearCart" class="secondary-button" type="button">Очистити</button>
+      </div>
+    </section>
+
+    <section class="checkout-panel">
+      <p class="eyebrow">Оформлення</p>
+      <h2>Дані покупця</h2>
+      <form id="orderForm" novalidate>
+        <label>
+          Ім'я
+          <input name="name" type="text" placeholder="Іван Петренко" required>
+          <span class="field-error" data-error-for="name"></span>
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" placeholder="ivan@example.com" required>
+          <span class="field-error" data-error-for="email"></span>
+        </label>
+        <label>
+          Телефон
+          <input name="phone" type="tel" placeholder="+380991112233" required>
+          <span class="field-error" data-error-for="phone"></span>
+        </label>
+        <label>
+          Адреса
+          <input name="address" type="text" placeholder="Київ, вул. Хрещатик, 1" required>
+          <span class="field-error" data-error-for="address"></span>
+        </label>
+        <label>
+          Доставка
+          <select name="delivery">
+            <option value="Нова пошта">Нова пошта</option>
+            <option value="Укрпошта">Укрпошта</option>
+            <option value="Кур'єр">Кур'єр</option>
+          </select>
+        </label>
+        <label class="checkbox-row">
+          <input name="newsletter" type="checkbox">
+          Отримувати акційні пропозиції
+        </label>
+        <button class="primary-button" type="submit">Оформити замовлення</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Дані замовлень зберігаються у localStorage для демонстрації роботи проєкту.</p>
+  </footer>
+</body>
+</html>
